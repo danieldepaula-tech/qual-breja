@@ -1,0 +1,22 @@
+{
+  "name": "Qual Breja?",
+  "short_name": "Qual Breja?",
+  "description": "O app QUAL BREJA? é a calculadora que ajuda você a descobrir qual breja vale mais a pena.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#facc15",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

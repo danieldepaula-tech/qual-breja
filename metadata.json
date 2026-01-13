@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Cerveja",
+  "description": "Um app rápido e intuitivo para comparar o preço de diferentes embalagens de cerveja e descobrir qual o melhor custo-benefício por mililitro.",
+  "requestFramePermissions": []
+}
